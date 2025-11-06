@@ -1,0 +1,36 @@
+[
+  {
+    "id": "q1",
+    "text": "Did the SDR build rapport with the prospect?",
+    "answerFormat": "multiple_choice",
+    "options": ["Yes", "No", "Partially"],
+    "includeInReport": true
+  },
+  {
+    "id": "q2",
+    "text": "Rate the SDR's objection handling on a scale of 1-5",
+    "answerFormat": "rating_scale",
+    "scaleRange": { "min": 1, "max": 5 },
+    "includeInReport": true
+  },
+  {
+    "id": "q3",
+    "text": "Did the SDR identify pain points?",
+    "answerFormat": "multiple_choice",
+    "options": ["Yes", "No", "Partially"],
+    "includeInReport": true
+  },
+  {
+    "id": "q4",
+    "text": "Did the SDR schedule a next step?",
+    "answerFormat": "multiple_choice",
+    "options": ["Yes", "No"],
+    "includeInReport": true
+  },
+  {
+    "id": "q5",
+    "text": "Summarize the key pain points discussed",
+    "answerFormat": "free_text",
+    "includeInReport": false
+  }
+]

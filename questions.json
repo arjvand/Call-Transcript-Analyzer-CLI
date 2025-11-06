@@ -1,0 +1,16 @@
+[
+  {
+    "id": "q1",
+    "text": "Did the SDR build rapport with the prospect?",
+    "answerFormat": "multiple_choice",
+    "options": ["Yes", "No", "Partially"],
+    "includeInReport": true
+  },
+  {
+    "id": "q2",
+    "text": "Rate the SDR's objection handling (1-5)",
+    "answerFormat": "rating_scale",
+    "scaleRange": { "min": 1, "max": 5 },
+    "includeInReport": true
+  }
+]
